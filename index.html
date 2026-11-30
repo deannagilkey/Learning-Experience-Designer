@@ -781,7 +781,14 @@ footer .contact a{display:inline-flex;align-items:center;gap:.35em;vertical-alig
         <summary class="cert-group-summary"><span>Read about my role and the workflow behind it</span><i class="cert-chevron"></i></summary>
         <div class="cs-block">
           <h4 class="cs-head">My Role</h4>
-          <p>Designed and built the Airtable intake system &mdash; both the structured request form and the underlying base tracking course listings and program proposals &mdash; as part of the team's broader effort to establish repeatable governance for a platform that had been run ad hoc.</p>
+          <p>Designed and built the Airtable intake system &mdash; both the structured request form and the underlying base tracking course listings and program proposals &mdash; as part of the team's broader effort to establish repeatable governance for a platform that had been run ad hoc. Documented the resulting workflow and architecture in a written overview for leadership, so the design logic &mdash; not just the forms themselves &mdash; was something the team could review, question, and sign off on.</p>
+        </div>
+
+        <div class="cs-block">
+          <h4 class="cs-head">The Workflow</h4>
+          <p>Two standalone forms write to two linked tables, each serving a different stage of a course's life. <strong>New Program Proposals</strong> collects the internal case for a new course &mdash; sponsor, content, build plan, and, where relevant, the details needed to set up an Accredible digital badge or certificate. <strong>Catalog Listing</strong> collects the public-facing information needed to list that course in the Pitt Professional Canvas Catalog, once it's ready.</p>
+          <p>The listing form can optionally link back to its proposal, which auto-fills the proposal's title, faculty sponsor, and credential name onto the listing record &mdash; read-only fields that stay in sync if the proposal changes and never need re-entry. Public-facing content is deliberately kept separate rather than pulled through automatically: catalog descriptions and pricing are often rewritten for a public audience, while internal detail like workforce-alignment notes and module-by-module objectives stays in the proposal where it belongs.</p>
+          <p class="cs-takeaway" style="margin-top:.8rem;"><strong>Open questions flagged for leadership:</strong> whether a proposal should be required before a listing can be created, what the four status values (Submitted, In Review, Approved, Listed) should formally mean, whether format/modality terminology should be standardized across both forms, and how much design detail is actually needed for the Accredible badging section.</p>
         </div>
 
         <div class="cs-block">
