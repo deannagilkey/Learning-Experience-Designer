@@ -786,20 +786,21 @@ footer .contact a{display:inline-flex;align-items:center;gap:.35em;vertical-alig
 
         <div class="cs-block">
           <h4 class="cs-head">The Workflow</h4>
-          <p>Two standalone forms write to two linked tables, each serving a different stage of a course's life. <strong>New Program Proposals</strong> collects the internal case for a new course &mdash; sponsor, content, build plan, and, where relevant, the details needed to set up an Accredible digital badge or certificate. <strong>Catalog Listing</strong> collects the public-facing information needed to list that course in the Pitt Professional Canvas Catalog, once it's ready.</p>
-          <p>The listing form can optionally link back to its proposal, which auto-fills the proposal's title, faculty sponsor, and credential name onto the listing record &mdash; read-only fields that stay in sync if the proposal changes and never need re-entry. Public-facing content is deliberately kept separate rather than pulled through automatically: catalog descriptions and pricing are often rewritten for a public audience, while internal detail like workforce-alignment notes and module-by-module objectives stays in the proposal where it belongs.</p>
+          <p>Two forms feed two linked tables, each serving a different stage of a course's life. <strong>New Program Proposals</strong> collects the internal case for review &mdash; sponsor, description, a module-by-module breakdown, CE and pricing details, and, conditionally, what's needed to set up an Accredible digital badge or certificate. The form adapts as it's filled out: module fields appear one at a time as the module count goes up, and the Accredible section only appears at all if the sponsor says a credential is being offered.</p>
+          <p><strong>Catalog Listing</strong> collects what's needed to publish the course publicly. Its key design decision is what happens once an <em>approved</em> proposal is linked to it: ten fields &mdash; overview, description, learning objectives, audience, module count, stage breakdown, completion time, certificate/CEU, and price &mdash; disappear from the form entirely and are pulled through from the proposal instead, so no one re-enters information that already went through review. Skip that link, and all ten fields reappear and become required, so a listing can still stand on its own without a proposal behind it.</p>
+          <p>In practice: a sponsor submits a proposal, it's reviewed and its status updated, and the submitter then completes the Catalog Listing form by linking the now-approved proposal &mdash; at which point the listing pulls the proposal's title, sponsor, and credential name through automatically.</p>
         </div>
 
         <div class="cs-block">
           <h4 class="cs-head">The Forms</h4>
           <div class="shot-grid shot-grid-narrow">
-            <figure class="shot shot-wide" data-full="assets/pp-ops-program-proposal-form-v2.png" tabindex="0" role="button" aria-label="Open larger view">
-              <div class="shot-frame"><img src="assets/pp-ops-program-proposal-form-v2.png" alt="Pitt Professional New Program Proposals form" loading="lazy"></div>
-              <figcaption>The New Program Proposals form &mdash; registration info, faculty sponsor, and course description, including what's needed to set up the Accredible digital badge or certificate.</figcaption>
+            <figure class="shot shot-wide" data-full="assets/pp-ops-program-proposal-v3.png" tabindex="0" role="button" aria-label="Open larger view">
+              <div class="shot-frame"><img src="assets/pp-ops-program-proposal-v3.png" alt="Pitt Professional New Program Proposals form" loading="lazy"></div>
+              <figcaption>The New Program Proposals form &mdash; registration info, faculty sponsor, course description, modules, and what's needed to set up an Accredible digital badge or certificate.</figcaption>
             </figure>
-            <figure class="shot shot-wide" data-full="assets/pp-ops-course-listing-form.png" tabindex="0" role="button" aria-label="Open larger view">
-              <div class="shot-frame"><img src="assets/pp-ops-course-listing-form.png" alt="Pitt Professional Course Listing Form, technical details section" loading="lazy"></div>
-              <figcaption>The companion Course Listing form &mdash; stage breakdown, format, certificate/CEU details, registration fee, and the catalog card image, all captured up front for Canvas Catalog.</figcaption>
+            <figure class="shot shot-wide" data-full="assets/pp-ops-catalog-listing-v3.png" tabindex="0" role="button" aria-label="Open larger view">
+              <div class="shot-frame"><img src="assets/pp-ops-catalog-listing-v3.png" alt="Pitt Professional Catalog Listing form, with approved proposal linking" loading="lazy"></div>
+              <figcaption>The Catalog Listing form &mdash; linking an approved proposal hides ten fields and pulls that information through automatically instead of asking for it twice.</figcaption>
             </figure>
           </div>
         </div>
